@@ -1,2 +1,17 @@
+# Threat Modeling Report
+
 ## Diagram:
-![image](https://user-images.githubusercontent.com/10209839/208301997-2fe97fe3-f1e3-44a9-ae4d-32e3f86311de.png)
+![image](https://user-images.githubusercontent.com/10209839/208302480-1da47731-059a-4476-9f94-44b5a34fd230.png)
+
+## Diagram Summary:
+
+================ ===== =======================================
+DREAD            Score Explanation
+---------------- ----- ---------------------------------------
+Damage
+Reproducibility
+Exploitability
+Affected Users
+Discoverability
+**Total**
+================ ===== =======================================
