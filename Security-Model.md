@@ -9,9 +9,9 @@
 | ----------- | ----------- |
 | Not Started            | 0           |
 | Not Applicable         | 0           |
-| Needs Investigation    | 0           |
-| Mitigation Implemented | 0           |
-| Total Migrated         | 0           |
+| Needs Investigation    | 1           |
+| Mitigation Implemented | 10           |
+| Total Migrated         | 11           |
 
 ### Interaction: HTTPS:
 ![image](https://user-images.githubusercontent.com/10209839/208303296-720a485a-9fc7-4343-8907-ee475ebd0c80.png)
