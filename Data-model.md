@@ -1,5 +1,7 @@
+# ER Diagram
 ![image](https://user-images.githubusercontent.com/47561214/208894408-521c0c7e-e629-4b0b-a4ad-0d38a23050a5.png)
 
+# Entities description 
 * A one-to-many relationship between Student and Enrollment entities. A student can be enrolled in any number of courses.
 * A one-to-many relationship between Course and Enrollment entities. A course can have any number of students enrolled in it.
 * There's a one-to-zero-or-one relationship between the Instructor and the OfficeAssignment entities. An office assignment only exists in relation to the instructor it's assigned to, and therefore its primary key is also its foreign key to the Instructor entity. 
