@@ -1,6 +1,7 @@
 # Component Interaction Diagram
 ![image](https://user-images.githubusercontent.com/47561214/208996003-db1f6d19-e1f0-4515-a290-4af796b194f9.png)
 
+
 # Resiliency Model
 <html>
 <body>
@@ -22,6 +23,7 @@ ID | Interaction | Interaction description
 </body>
 </html>
 
+
 # Resiliency Model (discover)
 <html>
 <body>
@@ -40,10 +42,11 @@ No | Interaction ID | Interaction Name | Failure Short Name | Failure Descriptio
 </body>
 </html>
 
+
 # Resiliency Model (rate)
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-c67e4640-7fff-d90d-6a13-92f4305c0ba5"><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-7d21679b-7fff-614b-d9f6-220bb77be9bf"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 № | Effects | Portion affected | Detection | Resolution | Likelihood | Rate
 -- | -- | -- | -- | -- | -- | --
@@ -55,8 +58,6 @@ No | Interaction ID | Interaction Name | Failure Short Name | Failure Descriptio
 6 | Major impairment | More than 50% | Less than 5 minutes | Between 5 min and 45 min | More than once a year | 96
 7 | Major impairment | More than 50% | Less than 5 minutes | Between 5 min and 45 min | More than once a year | 96
 8 | No noticeable effect | Less than 2% | Less than 5 minutes | Less than 5 minutes | More than once a year | 20
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
 
 </div><br /></b><!--EndFragment-->
 </body>
