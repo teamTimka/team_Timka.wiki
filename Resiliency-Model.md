@@ -7,7 +7,7 @@
 # Resiliency Model (discover)
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-cf28ea65-7fff-3fa4-2bdc-ce8e1e120aaa"><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-5225a24e-7fff-b128-d25f-9c531c65722c"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 No | Interaction ID | Interaction Name | Failure Short Name | Failure Description | Response
 -- | -- | -- | -- | -- | --
@@ -18,10 +18,9 @@ No | Interaction ID | Interaction Name | Failure Short Name | Failure Descriptio
 5 | 2 | Components - Services | LNU credentials expire | We can not establish a connection with LNU if credentials will expire after a certain amount of time | API Gateway (which is a proxy  server) can not proceed with the  request and send/receive messages from the pool
 6 | 8 | LNU App - LNU Database | No space left on disk | We won’t be able to create new events if server won’t have enough memory | Errors for any create event request, reading events will work as usual
 
-</div></b><!--EndFragment-->
+</div><br /></b><!--EndFragment-->
 </body>
 </html>
-[Follow link please](https://github.com/teamTimka/team_Timka/blob/main/ResiliencyModel/Resiliency%20Model%20(discover).pdf)
 
 # Resiliency Model (rate)
 [Follow link please](https://github.com/teamTimka/team_Timka/blob/main/ResiliencyModel/Resiliency%20Model%20(rate).pdf)
