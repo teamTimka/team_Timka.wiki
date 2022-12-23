@@ -2,7 +2,25 @@
 ![image](https://user-images.githubusercontent.com/47561214/208996003-db1f6d19-e1f0-4515-a290-4af796b194f9.png)
 
 # Resiliency Model
-![image](https://user-images.githubusercontent.com/47561214/208995838-e5f1eaf2-d03b-4d6b-95e8-5e657acb8442.png)
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-f0c89019-7fff-195e-3df9-807a07a456dc"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+ID | Interaction | Interaction description
+-- | -- | --
+1 | User - SPA application | All of the user's interactions with the website.
+2 | Components - Services | Components use services to connect with the backend.
+3 | User Service - Authentication Service | Services are connected and depend on each other
+4 | User service - Authentication app | User service connects with the authentication app to handle registration and login.
+5 | User service - Core app | User service connects with the core app to handle user interactions - all UI user and admin actions - add, editing, deletions.
+6 | All crucial services for different program parts - LNU app | All the services use the LNU app module to handle creations, editing, or deletions.
+7 | Core app - Database | Core app connects to the database to perform user edits.
+8 | LNU app - Database | LNU app connects to the database to perform all the action with specific object
+9 | Authentication app - Database | Auth app connects to the database to create a user and to perform authentication.
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 
 # Resiliency Model (discover)
 <html>
@@ -23,4 +41,23 @@ No | Interaction ID | Interaction Name | Failure Short Name | Failure Descriptio
 </html>
 
 # Resiliency Model (rate)
-[Follow link please](https://github.com/teamTimka/team_Timka/blob/main/ResiliencyModel/Resiliency%20Model%20(rate).pdf)
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-c67e4640-7fff-d90d-6a13-92f4305c0ba5"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+№ | Effects | Portion affected | Detection | Resolution | Likelihood | Rate
+-- | -- | -- | -- | -- | -- | --
+1 | No noticeable effect | Less than 2% | Less than 5 minutes | Between 5 min and 45 min | Less than once a year | 4
+2 | Major impairment of core functionality or data loss | More than 50% | Between 5 min and 15 min | Between 5 min and 45 min | More than once a year | 96
+3 | Major impairment of core functionality or data loss | More than 50% | Between 5 min and 15 min | Between 5 min and 45 min | More than once a year | 96
+4 | No noticeable effect | Less than 2% | Less than 5 minutes | Less than 5 minutes | More than once a month | 4
+5 | No noticeable effect | Less than 2% | Less than 5 minutes | Less than 5 minutes | More than once a month | 4
+6 | Major impairment | More than 50% | Less than 5 minutes | Between 5 min and 45 min | More than once a year | 96
+7 | Major impairment | More than 50% | Less than 5 minutes | Between 5 min and 45 min | More than once a year | 96
+8 | No noticeable effect | Less than 2% | Less than 5 minutes | Less than 5 minutes | More than once a year | 20
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
