@@ -29,7 +29,7 @@ ID | Interaction | Interaction description
 # Resiliency Model (discover)
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3d234c7c-7fff-24e1-9cf2-5d30826a91ef"><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-cdeaf263-7fff-8875-9a37-b5ed523faa5a"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 No | Interaction ID | Interaction Name | Failure Short Name | Failure Description | Response
 -- | -- | -- | -- | -- | --
@@ -39,6 +39,8 @@ No | Interaction ID | Interaction Name | Failure Short Name | Failure Descriptio
 4 | 4 | User Service - Auth App | Bad auth: Authentication | Entered incorrect credentials | User is not logged in
 5 | 2 | Components - Services | LNU credentials expire | We can not establish a connection with LNU if credentials will expire after a certain amount of time | API Gateway (which is a proxy  server) can not proceed with the  request and send/receive messages from the pool
 6 | 8 | LNU App - LNU Database | No space left on disk | We won’t be able to create new events if server won’t have enough memory | Errors for any create event request, reading events will work as usual
+7 | 7 | Core App - LNU Database | Database unreachable | We may lose access to DB due to connectivity issues | Service won’t be able to write new changes to DB but will be able to handle read requests with precached info
+8 | 9 | Auth App - LNU Database | No space left on disk | We won’t be able to create new user | Errors for creating user
 
 </div></b><!--EndFragment-->
 </body>
