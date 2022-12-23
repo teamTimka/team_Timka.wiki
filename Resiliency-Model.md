@@ -1,9 +1,11 @@
 # Component Interaction Diagram
+
 ![image](https://user-images.githubusercontent.com/47561214/208996003-db1f6d19-e1f0-4515-a290-4af796b194f9.png)
 
 
 # Resiliency Model
-<html>
+
+html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-f0c89019-7fff-195e-3df9-807a07a456dc"><div dir="ltr" style="margin-left:0pt;" align="left">
 
@@ -25,6 +27,7 @@ ID | Interaction | Interaction description
 
 
 # Resiliency Model (discover)
+
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-5225a24e-7fff-b128-d25f-9c531c65722c"><div dir="ltr" style="margin-left:0pt;" align="left">
